@@ -1,0 +1,3 @@
+For dense splitting, we adopt 50%/25%/25% splitting for training set, validation set and test set.
+在此目录放置从下载链接获取的数据集文件
+也可以根据需要替换为自己的数据集
