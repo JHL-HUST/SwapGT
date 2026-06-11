@@ -3,6 +3,7 @@ This is the code for our NeurIPS 2025 paper
 [**Rethinking Tokenized Graph Transformers for Node Classification**](https://arxiv.org/abs/2502.08101).
 
 ![SwapGT](./SwapGT.png)
+
 ![Token swapping](./Token_swapping.png)
 
 ## Requirements
